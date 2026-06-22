@@ -1,0 +1,99 @@
+.section {
+    padding-block: 2.5rem;
+    background: #FAFAFA;
+}
+
+.header {
+    display: grid;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+}
+
+.title {
+    margin: 0;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    color: var(--foreground);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    font-size: var(--lp-title-4xl, 2.25rem);
+    line-height: var(--lp-title-4xl-leading, 2.5rem);
+}
+
+@media (min-width: 768px) {
+    .title {
+        font-size: var(--lp-title-5xl, 3rem);
+        line-height: var(--lp-title-5xl-leading, 1);
+    }
+}
+
+.subtitle {
+    margin: 0;
+    font-family: var(--lp-font-body, 'Roboto', sans-serif);
+    color: var(--muted-foreground);
+    font-size: var(--lp-text-base, 1rem);
+    line-height: var(--lp-text-base-leading, 1.5rem);
+    font-weight: 400;
+}
+
+.steps {
+    display: grid;
+    gap: 1rem;
+    margin-top: 1.25rem;
+}
+
+.step {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: #FFFFFF;
+    padding: 1rem;
+}
+
+.stepNum {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.1rem;
+    aspect-ratio: 1 / 1;
+    border-radius: 999px;
+    background: #FFD700;
+    color: #000000;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-weight: 700;
+    font-size: var(--lp-text-lg, 1.125rem);
+    margin-bottom: 0.65rem;
+}
+
+.stepTitle {
+    margin: 0;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    color: var(--foreground);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    font-size: var(--lp-text-lg, 1.125rem);
+    line-height: var(--lp-text-lg-leading, 1.75rem);
+}
+
+.stepText {
+    margin: 0.4rem 0 0;
+    font-family: var(--lp-font-body, 'Roboto', sans-serif);
+    color: var(--muted-foreground);
+    font-size: var(--lp-text-base, 1rem);
+    line-height: var(--lp-text-base-leading, 1.5rem);
+    font-weight: 400;
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+    .steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1025px) {
+    .section {
+        padding-block: 3.25rem;
+    }
+    .steps {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.25rem;
+    }
+}

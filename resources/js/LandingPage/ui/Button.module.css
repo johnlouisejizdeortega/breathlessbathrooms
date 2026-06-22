@@ -1,0 +1,65 @@
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    border: 1px solid transparent;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-size: var(--lp-text-base, 1rem);
+    font-weight: 600;
+    text-decoration: none;
+    line-height: 1;
+    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.button:focus-visible {
+    outline: 0.2rem solid var(--border);
+    outline-offset: 0.2rem;
+}
+
+.primary {
+    background: #FFD700;
+    color: #000000;
+    border: 1px solid #FFD700;
+}
+
+.primary:hover {
+    background: #FFC700;
+    border-color: #FFC700;
+}
+
+.secondary {
+    background: #000000;
+    color: #FFFFFF;
+    border: 1px solid transparent;
+}
+
+.secondary:hover {
+    background: #000000;
+    border-color: transparent;
+    filter: brightness(1.05);
+}
+
+.ghost {
+    background: transparent;
+    color: var(--foreground);
+    border-color: transparent;
+}
+
+.ghost:hover {
+    background: var(--muted);
+}
+
+.sm {
+    padding: 0.6rem 0.85rem;
+    border-radius: 0.65rem;
+    font-size: var(--lp-text-base, 1rem);
+}
+
+@media (max-width: 640px) {
+    .button {
+        width: 100%;
+    }
+}

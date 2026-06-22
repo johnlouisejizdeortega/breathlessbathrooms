@@ -1,0 +1,88 @@
+.wrap {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: #000000;
+    backdrop-filter: none;
+    border-bottom: 2px solid #FFD700;
+}
+
+@supports (backdrop-filter: blur(1px)) {
+    .wrap {
+        backdrop-filter: blur(0.6rem);
+    }
+}
+
+.bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: 0.85rem;
+    gap: 1rem;
+}
+
+.tagline {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+}
+
+.taglineImage {
+    height: 80px;
+    width: auto;
+    object-fit: contain;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    color: #B8860B;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+}
+
+.logo {
+    height: auto;
+    max-height: 80px;
+    width: auto;
+    max-width: 240px;
+    object-fit: contain;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.skip {
+    position: absolute;
+    left: -9999px;
+    top: 0.25rem;
+    background: var(--foreground);
+    color: var(--background);
+    padding: 0.6rem 0.75rem;
+    border-radius: 0.75rem;
+    z-index: 50;
+}
+
+.skip:focus {
+    left: 0.75rem;
+}
+
+/* Mobile responsive for tagline */
+@media (max-width: 768px) {
+    .taglineImage {
+        height: 60px;
+    }
+}
+
+@media (max-width: 540px) {
+    .taglineImage {
+        height: 40px;
+    }
+}

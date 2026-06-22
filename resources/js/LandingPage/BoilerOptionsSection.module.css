@@ -1,0 +1,305 @@
+.section {
+    padding-block: 3rem;
+    background: #FAFAFA;
+}
+
+.header {
+    text-align: center;
+}
+
+.eyebrow {
+    display: inline-flex;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-weight: 600;
+    font-size: var(--lp-text-sm, 0.875rem);
+    line-height: var(--lp-text-sm-leading, 1.25rem);
+    border: 1px solid var(--border);
+    background: color-mix(in oklch, var(--muted) 85%, transparent);
+}
+
+.title {
+    margin: 1rem auto 0;
+    max-width: var(--lp-max-w-4xl, 56rem);
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-size: var(--lp-title-4xl, 2.25rem);
+    line-height: var(--lp-title-4xl-leading, 2.5rem);
+    font-weight: 700;
+}
+
+.emphasis {
+    color: #000000;
+}
+
+.subtitle {
+    margin: 1rem auto 0;
+    max-width: var(--lp-max-w-4xl, 56rem);
+    font-family: var(--lp-font-body, 'Roboto', sans-serif);
+    color: var(--muted-foreground);
+    font-size: var(--lp-text-xl, 1.25rem);
+    line-height: 1.75rem;
+    font-weight: 400;
+}
+
+.grid {
+    margin-top: 1.75rem;
+    display: grid;
+    gap: var(--lp-gap-6, 1.5rem);
+}
+
+.card {
+    position: relative;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: #FFFFFF;
+    padding: 1.1rem;
+}
+
+.label {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    padding: 0.3rem 0.65rem;
+    border-radius: 999px;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-weight: 700;
+    font-size: var(--lp-text-sm, 0.875rem);
+    line-height: var(--lp-text-sm-leading, 1.25rem);
+    border: 1px solid #FFD700;
+    background: #000000;
+    color: #B8860B;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.icon {
+    font-size: var(--lp-title-5xl, 3rem);
+    margin-bottom: 0.75rem;
+}
+
+.boilerImage {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto 1.25rem;
+    display: block;
+}
+
+.cardTop {
+    padding-right: 0.25rem;
+}
+
+.brand {
+    margin: 0;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-size: var(--lp-text-xl, 1.25rem);
+    line-height: var(--lp-text-xl-leading, 1.75rem);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    color: var(--foreground);
+}
+
+.model {
+    margin: 0.5rem 0 0;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    color: var(--muted-foreground);
+    font-weight: 600;
+    font-size: var(--lp-text-sm, 0.875rem);
+    line-height: var(--lp-text-sm-leading, 1.25rem);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.description {
+    margin: 0.75rem 0 0;
+    font-family: var(--lp-font-body, 'Roboto', sans-serif);
+    color: var(--foreground);
+    font-style: normal;
+    font-size: var(--lp-text-base, 1rem);
+    line-height: var(--lp-text-base-leading, 1.5rem);
+    font-weight: 500;
+}
+
+.list {
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 0.7rem;
+    color: var(--foreground);
+}
+
+.li {
+    display: grid;
+    grid-template-columns: 1.25rem 1fr;
+    gap: 0.65rem;
+    align-items: start;
+}
+
+.tick {
+    width: 1.25rem;
+    height: 1.25rem;
+    display: grid;
+    place-items: center;
+    color: #B8860B;
+}
+
+.ctaWrapper {
+    margin-top: 1.5rem;
+}
+
+.cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    border: 1px solid #FFD700;
+    background: #FFD700;
+    color: #000000;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-weight: 600;
+    font-size: var(--lp-text-base, 1rem);
+    line-height: 1;
+    text-decoration: none;
+    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.cta:hover {
+    background: #FFC700;
+    border-color: #FFC700;
+}
+
+.ctaNote {
+    margin: 0.5rem 0 0;
+    text-align: center;
+    font-family: var(--lp-font-body, 'Roboto', sans-serif);
+    font-size: var(--lp-text-sm, 0.875rem);
+    color: var(--muted-foreground);
+    font-weight: 500;
+}
+
+.trustBar {
+    margin: 2.5rem auto 0;
+    max-width: var(--lp-max-w-4xl, 56rem);
+    padding: 1rem 1.5rem;
+    background: #FFFFFF;
+    border: 2px solid #FFD700;
+    border-radius: var(--radius);
+    text-align: center;
+    font-family: var(--lp-font-body, 'Roboto', sans-serif);
+    font-weight: 500;
+    font-size: var(--lp-text-base, 1rem);
+    line-height: var(--lp-text-base-leading, 1.5rem);
+    color: var(--muted-foreground);
+}
+
+.bottomCta {
+    margin-top: 3rem;
+    padding: 2rem 1.5rem;
+    background: #FFFFFF;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    text-align: center;
+}
+
+.bottomCtaTitle {
+    margin: 0;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-size: var(--lp-text-2xl, 1.5rem);
+    line-height: var(--lp-text-2xl-leading, 2rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    color: var(--foreground);
+}
+
+.bottomCtaDesc {
+    margin: 0.75rem auto 0;
+    max-width: var(--lp-max-w-4xl, 56rem);
+    font-family: var(--lp-font-body, 'Roboto', sans-serif);
+    color: var(--muted-foreground);
+    font-size: var(--lp-text-base, 1rem);
+    line-height: var(--lp-text-base-leading, 1.5rem);
+    font-weight: 400;
+}
+
+.bottomCtaActions {
+    margin-top: 1.5rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.bottomCtaButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    background: #FFD700;
+    color: #000000;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-size: var(--lp-text-base, 1rem);
+    font-weight: 600;
+    text-decoration: none;
+    line-height: 1;
+    border: 1px solid #FFD700;
+    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.bottomCtaButton:hover {
+    background: #FFC700;
+    border-color: #FFC700;
+}
+
+.bottomCtaPhone {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    background: #000000;
+    color: #FFFFFF;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-size: var(--lp-text-base, 1rem);
+    font-weight: 600;
+    text-decoration: none;
+    line-height: 1;
+    border: 1px solid transparent;
+    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.bottomCtaPhone:hover {
+    background: #000000;
+    border-color: transparent;
+    filter: brightness(1.05);
+}
+
+@media (min-width: 1025px) {
+    .section {
+        padding-block: 4rem;
+    }
+
+    .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 768px) {
+    .title {
+        font-size: var(--lp-title-5xl, 3rem);
+        line-height: var(--lp-title-5xl-leading, 1);
+    }
+
+    .subtitle {
+        font-size: var(--lp-text-2xl, 1.5rem);
+        line-height: 2rem;
+    }
+}

@@ -1,0 +1,107 @@
+.footer {
+    padding-block: 2.25rem 1.25rem;
+    border-top: 2px solid #FFD700;
+    background: #000000;
+}
+
+.top {
+    display: grid;
+    gap: 1.25rem;
+    color: #CCCCCC;
+}
+
+.brandBlock {
+    display: grid;
+    gap: 0.6rem;
+}
+
+.footerLogo {
+    height: auto;
+    max-height: 80px;
+    width: auto;
+    max-width: 240px;
+    object-fit: contain;
+    margin-bottom: 0.5rem;
+}
+
+.brandName {
+    color: #FFFFFF;
+    font-weight: 950;
+    letter-spacing: -0.02em;
+    font-size: var(--lp-text-lg, 1.125rem);
+    line-height: 1.2;
+}
+
+.locationRow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.muted {
+    color: color-mix(in oklch, white 78%, transparent);
+}
+
+.contactBlock {
+    display: grid;
+    gap: 0.65rem;
+    justify-self: end;
+    text-align: right;
+}
+
+.contactLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    text-decoration: none;
+    color: #FFFFFF;
+    font-weight: 800;
+    width: fit-content;
+    justify-content: flex-end;
+}
+
+.contactLink:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+.contactLink:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+    border-radius: 0.35rem;
+}
+
+.bottom {
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid color-mix(in oklch, white 18%, transparent);
+}
+
+.copyLine {
+    margin: 0;
+    line-height: 1.8;
+    font-size: var(--lp-text-sm, 0.875rem);
+    color: color-mix(in oklch, var(--muted-foreground) 85%, transparent);
+    text-align: center;
+}
+
+.icon {
+    flex: 0 0 auto;
+    color: #B8860B;
+}
+
+@media (min-width: 641px) {
+    .top {
+        grid-template-columns: 1.1fr 1fr;
+        align-items: start;
+        gap: 1.5rem;
+    }
+}
+
+@media (min-width: 1025px) {
+    .top {
+        grid-template-columns: 1.1fr 1fr;
+        align-items: start;
+        gap: 2rem;
+    }
+}

@@ -1,0 +1,49 @@
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.box {
+    background: #ffffff;
+    border-radius: 1rem;
+    width: 100%;
+    max-width: 580px;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    padding: 1rem;
+}
+
+.close {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.25rem;
+    color: #333;
+    border-radius: 0.25rem;
+    z-index: 1;
+}
+
+.close:hover {
+    background: #f0f0f0;
+}
+
+.iframe {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 550px;
+    border: none;
+}

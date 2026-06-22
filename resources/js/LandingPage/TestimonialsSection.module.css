@@ -1,0 +1,275 @@
+.section {
+    padding-block: 3rem;
+    background: #FAFAFA;
+}
+
+.header {
+    text-align: center;
+}
+
+.eyebrow {
+    display: inline-flex;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-weight: 600;
+    font-size: var(--lp-text-sm, 0.875rem);
+    line-height: var(--lp-text-sm-leading, 1.25rem);
+    border: 1px solid var(--border);
+    background: #FFFFFF;
+}
+
+.title {
+    margin: 1rem auto 0;
+    max-width: var(--lp-max-w-4xl, 56rem);
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-size: var(--lp-title-4xl, 2.25rem);
+    line-height: var(--lp-title-4xl-leading, 2.5rem);
+    font-weight: 700;
+}
+
+.emphasis {
+    color: #000000;
+}
+
+.ratingRow {
+    margin-top: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.5rem 0.85rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: #FFFFFF;
+}
+
+.stars {
+    color: #B8860B;
+    letter-spacing: 0.05em;
+}
+
+.ratingText {
+    font-weight: 900;
+}
+
+.subtitle {
+    margin: 1rem auto 0;
+    max-width: var(--lp-max-w-4xl, 56rem);
+    font-family: var(--lp-font-body, 'Roboto', sans-serif);
+    color: var(--muted-foreground);
+    font-size: var(--lp-text-xl, 1.25rem);
+    line-height: 1.75rem;
+    font-weight: 400;
+}
+
+.socialProofBar {
+    margin-top: 1.25rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1.25rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: #FFFFFF;
+    font-weight: 700;
+    font-size: var(--lp-text-base, 1rem);
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.googleRating {
+    margin-top: 1.25rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.6rem 1rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: #FFFFFF;
+}
+
+.googleLogo {
+    height: 24px;
+    width: auto;
+}
+
+.ratingText {
+    font-family: var(--lp-font-body, 'Roboto', sans-serif);
+    font-weight: 700;
+    font-size: var(--lp-text-base, 1rem);
+    color: var(--foreground);
+}
+
+.grid {
+    margin-top: 1.75rem;
+    display: grid;
+    gap: var(--lp-gap-6, 1.5rem);
+}
+
+.carouselWrapper {
+    margin-top: 1.75rem;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+}
+
+.carouselWrapper:hover .carouselTrack {
+    animation-play-state: paused;
+}
+
+@keyframes scrollTestimonials {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.carouselTrack {
+    display: flex;
+    gap: var(--lp-gap-6, 1.5rem);
+    animation: scrollTestimonials 40s linear infinite;
+    width: fit-content;
+}
+
+.carouselCard {
+    flex: 0 0 auto;
+    width: 350px;
+    max-width: 90vw;
+}
+
+@media (min-width: 768px) {
+    .carouselCard {
+        width: 400px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .carouselCard {
+        width: 450px;
+    }
+}
+
+.card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: #FFFFFF;
+    padding: 1.1rem;
+}
+
+.cardHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.cardStars {
+    color: #B8860B;
+}
+
+.verifiedLabel {
+    font-family: var(--lp-font-body, 'Roboto', sans-serif);
+    font-size: var(--lp-text-sm, 0.875rem);
+    color: var(--muted-foreground);
+    font-weight: 600;
+}
+
+.quote {
+    margin: 0.9rem 0 0;
+    font-style: normal;
+    color: var(--foreground);
+    line-height: 1.75;
+    font-weight: 600;
+}
+
+.quoteClamped {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.seeMore {
+    display: inline-block;
+    margin-top: 0.4rem;
+    background: none;
+    border: none;
+    padding: 0;
+    color: #000000;
+    font-weight: 700;
+    font-size: var(--lp-text-sm, 0.875rem);
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.person {
+    margin-top: 1.25rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    flex-direction: column;
+}
+
+.name {
+    font-weight: 900;
+    font-size: var(--lp-text-base, 1rem);
+}
+
+.serviceType {
+    margin-top: 0.35rem;
+    font-family: var(--lp-font-body, 'Roboto', sans-serif);
+    color: var(--foreground);
+    font-size: var(--lp-text-sm, 0.875rem);
+    font-weight: 700;
+}
+
+.location {
+    color: var(--muted-foreground);
+    font-size: var(--lp-text-sm, 0.875rem);
+}
+
+.closingCta {
+    margin-top: 2.25rem;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    border-radius: var(--radius);
+    background: #FFFFFF;
+    border: 1px solid var(--border);
+}
+
+.closingText {
+    margin: 0 0 1.25rem;
+    font-size: var(--lp-text-xl, 1.25rem);
+    font-weight: 700;
+    color: var(--foreground);
+}
+
+@media (min-width: 768px) {
+    .title {
+        font-size: var(--lp-title-5xl, 3rem);
+        line-height: var(--lp-title-5xl-leading, 1);
+    }
+
+    .subtitle {
+        font-size: var(--lp-text-2xl, 1.5rem);
+        line-height: 2rem;
+    }
+}
+
+.ctaButton {
+    min-width: 200px;
+}
+
+@media (min-width: 1025px) {
+    .section {
+        padding-block: 4rem;
+    }
+
+    .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}

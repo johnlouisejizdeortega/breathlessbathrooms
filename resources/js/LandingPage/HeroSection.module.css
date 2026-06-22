@@ -1,0 +1,207 @@
+.section {
+    padding-block: clamp(2.25rem, 5.5vh, 4.5rem);
+    color: var(--foreground);
+    position: relative;
+    overflow: hidden;
+    background:
+        repeating-conic-gradient(
+            from 0deg at 50% 50%,
+            #000000 0deg 9deg,
+            #FFD700 9deg 18deg
+        );
+}
+
+/* -- Decorative background boilers -- */
+@keyframes floatBoiler {
+    0%, 100% { translate: 0 0; }
+    50%       { translate: 0 -14px; }
+}
+
+.bgBoiler {
+    position: absolute;
+    pointer-events: none;
+    user-select: none;
+    object-fit: contain;
+    opacity: 1;
+    filter: drop-shadow(0 8px 24px rgba(0,0,0,0.4));
+    z-index: 0;
+    animation: floatBoiler 4s ease-in-out infinite;
+}
+
+.bgBoiler1 {
+    width: clamp(140px, 16vw, 250px);
+    bottom: 8%;
+    left: 14%;
+    transform: rotate(-8deg);
+    animation-delay: 0s;
+}
+
+.bgBoiler2 {
+    width: clamp(160px, 18vw, 300px);
+    top: 8%;
+    left: 16%;
+    transform: rotate(5deg);
+    animation-delay: -1.3s;
+}
+
+.bgBoiler3 {
+    width: clamp(110px, 13vw, 200px);
+    bottom: 22%;
+    right: 18%;
+    transform: rotate(8deg);
+    animation-delay: -2.6s;
+}
+
+/* -- Grid -- */
+.grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: start;
+    max-width: 680px;
+    margin-inline: auto;
+}
+
+/* -- Columns -- */
+.left {
+    min-width: 0;
+    background: #ffffff;
+    border-radius: 1rem;
+    padding: 2rem 1.75rem;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+}
+
+.formIframe {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 550px;
+    border: none;
+}
+
+/* -- Badges -- */
+.badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    align-items: center;
+}
+
+.badgePremium {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    font-size: var(--lp-text-sm, 0.875rem);
+    background: #FFD700;
+    color: #000000;
+    border: 1px solid #FFD700;
+}
+
+.badgeSoft {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.4rem 0.75rem;
+    border-radius: 999px;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-weight: 600;
+    font-size: var(--lp-text-base, 1rem);
+    background: #FFFFFF;
+    border: 1px solid var(--border);
+    color: var(--foreground);
+}
+
+/* -- Headline -- */
+.title {
+    margin: 1rem 0 0.6rem;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-size: var(--lp-title-4xl, 2.25rem);
+    line-height: var(--lp-title-4xl-leading, 2.5rem);
+    font-weight: 700;
+    color: #000000;
+}
+
+.titleEmphasis {
+    color: #B8860B;
+}
+
+@media (min-width: 768px) {
+    .title {
+        font-size: var(--lp-title-5xl, 3rem);
+        line-height: 1.1;
+    }
+}
+
+@media (min-width: 1024px) {
+    .title {
+        font-size: var(--lp-title-6xl, 3.75rem);
+        line-height: 1;
+    }
+}
+
+/* -- Subtitle -- */
+.subtitle {
+    color: #000000;
+    font-family: var(--lp-font-body, 'Roboto', sans-serif);
+    font-size: var(--lp-text-xl, 1.25rem);
+    line-height: 1.75rem;
+    font-weight: 400;
+}
+
+@media (min-width: 768px) {
+    .subtitle {
+        font-size: var(--lp-text-2xl, 1.5rem);
+        line-height: 2rem;
+    }
+}
+
+/* -- CTA row -- */
+.ctaRow {
+    margin-top: 1.1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+/* -- Trust pills -- */
+.trustRow {
+    margin-top: 1rem;
+    display: grid;
+    gap: 0.5rem;
+}
+
+@media (min-width: 700px) {
+    .trustRow {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.trustPill {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.45rem 0.6rem;
+    border-radius: var(--radius);
+    background: #FFFFFF;
+    border: 1px solid var(--border);
+    font-family: var(--lp-font-body, 'Roboto', sans-serif);
+    font-weight: 500;
+    font-size: var(--lp-text-sm, 0.875rem);
+}
+
+.check {
+    flex-shrink: 0;
+    width: 1.1rem;
+    height: 1.1rem;
+    display: grid;
+    place-items: center;
+    border-radius: 999px;
+    background: #FFD700;
+    color: #000000;
+}

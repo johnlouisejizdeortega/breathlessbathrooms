@@ -1,0 +1,344 @@
+.section {
+    padding: 4rem 0;
+    background: #f9fafb;
+}
+
+.grid {
+    display: grid;
+    gap: 1.25rem;
+    align-items: start;
+}
+
+.card {
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    max-width: 36rem;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.iframeWrap {
+    width: 100%;
+    max-width: 100%;
+    position: relative;
+    min-height: 700px;
+}
+
+.iframe {
+    display: block;
+    width: 100%;
+    max-width: 100% !important;
+    min-height: 420px;
+    height: 100%;
+}
+
+@media (min-width: 768px) {
+    .iframe {
+        min-height: 520px;
+    }
+}
+
+.title {
+    margin: 0;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    color: var(--foreground);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    font-size: var(--lp-text-2xl, 1.5rem);
+    line-height: var(--lp-text-2xl-leading, 2rem);
+}
+
+@media (min-width: 768px) {
+    .title {
+        font-size: var(--lp-text-3xl, 1.875rem);
+        line-height: var(--lp-text-3xl-leading, 2.25rem);
+    }
+}
+
+.formHeader {
+    text-align: center;
+    margin-bottom: 1.25rem;
+}
+
+.formTitle {
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-size: var(--lp-text-2xl, 1.5rem);
+    line-height: var(--lp-text-2xl-leading, 2rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    margin: 0;
+    color: #000000;
+}
+
+.formSubtitle {
+    margin: 0.5rem 0 0;
+    font-family: var(--lp-font-body, 'Roboto', sans-serif);
+    font-size: var(--lp-text-base, 1rem);
+    line-height: var(--lp-text-base-leading, 1.5rem);
+    color: #000000;
+    font-weight: 400;
+}
+
+.subtitle {
+    margin: 0.6rem 0 0;
+    font-family: var(--lp-font-body, 'Roboto', sans-serif);
+    font-size: var(--lp-text-base, 1rem);
+    line-height: var(--lp-text-base-leading, 1.5rem);
+    color: var(--muted-foreground);
+    font-weight: 400;
+}
+
+.select {
+    width: 100%;
+    padding: 0.75rem 0.85rem;
+    border: 1px solid #CCCCCC;
+    border-radius: var(--radius);
+    font-family: var(--lp-font-body, 'Roboto', sans-serif);
+    background: #FFFFFF;
+    color: #000000;
+    font-weight: 400;
+}
+
+.form {
+    border: 1px solid #E5E5E5;
+    border-radius: var(--radius);
+    background: #FFFFFF;
+    padding: 1.15rem;
+}
+
+.fieldset {
+    border: 0;
+    padding: 0;
+    margin: 0;
+}
+
+.legend {
+    display: block;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-size: var(--lp-text-sm, 0.875rem);
+    font-weight: 600;
+    color: #000000;
+    margin-bottom: 0.5rem;
+}
+
+.radioGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+}
+
+.radioPill {
+    position: relative;
+    display: grid;
+    place-items: center;
+    padding: 0.8rem 0.75rem;
+    border: 1px solid #CCCCCC;
+    border-radius: calc(var(--radius) + 0.25rem);
+    background: #FFFFFF;
+    cursor: pointer;
+    font-family: var(--lp-font-body, 'Roboto', sans-serif);
+    font-weight: 500;
+    color: #000000;
+}
+
+.radioPill input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.radioPillInner {
+    width: 100%;
+    text-align: center;
+}
+
+.radioPill input:checked + .radioPillInner {
+    border-radius: calc(var(--radius) + 0.25rem);
+    outline: 2px solid #FFD700;
+    outline-offset: 2px;
+}
+
+.fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.85rem;
+}
+
+.submit {
+    width: 100%;
+}
+
+.privacy {
+    margin: 0.75rem 0 0;
+    font-size: var(--lp-text-sm, 0.875rem);
+    color: #333333;
+    text-align: center;
+    line-height: 1.4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-weight: 600;
+}
+
+.privacy svg {
+    color: #666666;
+    flex-shrink: 0;
+}
+
+.field {
+    display: grid;
+    gap: 0.35rem;
+}
+
+.fieldWide {
+    display: grid;
+    gap: 0.35rem;
+    grid-column: 1 / -1;
+}
+
+.label {
+    font-weight: 800;
+    color: #000000;
+}
+
+.input {
+    width: 100%;
+    padding: 0.75rem 0.9rem;
+    border-radius: 0.85rem;
+    border: 1px solid #CCCCCC;
+    font-size: var(--lp-text-base, 1rem);
+    color: #000000;
+    background: #FFFFFF;
+}
+
+.input:focus-visible {
+    outline: 0.2rem solid #FFD700;
+    outline-offset: 0.15rem;
+}
+
+.help {
+    margin: 0;
+    color: #333333;
+    font-size: var(--lp-text-base, 1rem);
+    line-height: 1.5;
+}
+
+.error {
+    margin: 0;
+    color: var(--destructive);
+    font-weight: 700;
+    font-size: var(--lp-text-base, 1rem);
+}
+
+.success {
+    margin: 0;
+    color: #000000;
+    font-weight: 800;
+    font-size: var(--lp-text-base, 1rem);
+}
+
+.actions {
+    margin-top: 1rem;
+}
+
+.aside {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: #FFFFFF;
+    padding: 1.15rem;
+}
+
+.asideTitle {
+    margin: 0;
+    font-weight: 950;
+    color: var(--foreground);
+    letter-spacing: -0.03em;
+}
+
+.asideList {
+    margin: 0.75rem 0 0;
+    padding-left: 1.15rem;
+    color: var(--muted-foreground);
+}
+
+.asideList li {
+    margin-block: 0.35rem;
+}
+
+/* Card variant - when form is displayed as a card in the hero */
+.card.card {
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+.card .form {
+    padding: 0.95rem;
+    border-radius: 1.1rem;
+}
+
+.card .formHeader {
+    margin-bottom: 0.85rem;
+}
+
+.card .formTitle {
+    font-size: var(--lp-text-xl, 1.25rem);
+}
+
+.card .fields {
+    gap: 0.75rem;
+}
+
+.card .input,
+.card .select {
+    padding: 0.65rem 0.8rem;
+}
+
+.card .radioPill {
+    padding: 0.65rem 0.65rem;
+}
+
+.card .actions {
+    margin-top: 0.85rem;
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+    .fields {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .fields {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 1025px) {
+    .section {
+        padding-block: 3.5rem;
+    }
+    .grid {
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 2rem;
+        align-items: start;
+    }
+    .form,
+    .aside {
+        padding: 1.5rem;
+    }
+}
+
+@media (min-width: 900px) {
+    .card .fields {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 0.75rem;
+    }
+
+    .card .fieldset {
+        grid-column: 1 / -1;
+    }
+}

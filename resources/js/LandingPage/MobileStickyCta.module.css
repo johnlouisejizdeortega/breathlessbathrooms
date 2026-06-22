@@ -1,0 +1,42 @@
+.wrap {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 1rem;
+    display: flex;
+    justify-content: center;
+    z-index: 50;
+    padding-inline: 1rem;
+}
+
+.button {
+    width: 100%;
+    max-width: 26rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    font-family: var(--lp-font-heading, 'Poppins', sans-serif);
+    font-size: var(--lp-text-base, 1rem);
+    font-weight: 600;
+    text-decoration: none;
+    line-height: 1;
+    border: 1px solid #FFD700;
+    background: #FFD700;
+    color: #000000;
+    box-shadow: 0 12px 30px color-mix(in oklch, black 30%, transparent);
+    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.button:hover {
+    background: #FFC700;
+    border-color: #FFC700;
+}
+
+@media (min-width: 769px) {
+    .wrap {
+        display: none;
+    }
+}
